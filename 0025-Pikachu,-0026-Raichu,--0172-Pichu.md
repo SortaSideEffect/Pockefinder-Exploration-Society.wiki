@@ -13,9 +13,9 @@ ABILITY BOOSTS AND FLAWS : 2 free attributes and +1 Dex, -1 Con
 
 You gain the Lightning Storm spell as an innate primal spell and can cast it once per day, it is automatically heightened by up to half your level but you can only ever create one cloud with it, not two.
 
-***
-You may take any of the following feats as an Ancestry Feat.
 
+You may take any of the following feats as an Ancestry Feat.
+***
 ***Adopted World***
 
 Level 5
