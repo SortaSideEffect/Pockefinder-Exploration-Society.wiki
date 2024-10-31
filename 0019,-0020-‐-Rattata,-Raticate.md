@@ -1,6 +1,5 @@
 Note for GMs and Players : This Pocket Creature's Design is not final and may be subject to changes in the future.
 
-While it is perfectly suited for NPCs in a combat Encounter, it may feel lackluster compared to the more Unique Ancestries of the Module.
 ***
 HIT POINTS : 8
 
