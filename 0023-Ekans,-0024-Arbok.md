@@ -12,9 +12,11 @@ ABILITY BOOSTS AND FLAWS : 3 Free Boosts and 1 Flaw (Or just 2 Free Boosts)
 
 
 ***Intimidate***
+
 You become trained in Intimidation or another skill if you would already be trained.
 When you roll initiative, you can Demoralize an observed foe as a free action. 
 If you're a Master in Intimidation, you can use a reaction to Demoralize your foe when you critically succeed at an attack roll.
+
 
 
 ***Shed Skin***
