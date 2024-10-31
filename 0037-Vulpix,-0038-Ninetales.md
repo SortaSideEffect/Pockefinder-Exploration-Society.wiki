@@ -33,6 +33,7 @@ A creature that Steps or Crawls doesn’t have to attempt a check or save.
 
 
 ***Fire Fox Trick***
+
 Requirement : You are a Fire Type.
 
 Level 5
