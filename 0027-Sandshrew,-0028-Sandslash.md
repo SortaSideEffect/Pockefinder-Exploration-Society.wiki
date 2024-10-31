@@ -9,6 +9,7 @@ SPEED : 25 feet
 ABILITY BOOSTS AND FLAWS : 2 free attributes, +1 Str or Con, -1 Int or Cha
 
 ***The Mouse-Mole Pokémon***
+
 You gain a pair of Digger’s Claws as natural weapons that you can furiously swipe with. 
 They deal 1d4 slashing damage and have the Razing, Agile, Finesse and Sweep traits. 
 
