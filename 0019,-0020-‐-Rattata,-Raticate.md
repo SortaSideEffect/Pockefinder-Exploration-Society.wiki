@@ -33,6 +33,7 @@ Starting level 13, if you roll a critical success against that type of save, the
 Level 1
 
 Requirement : Trained in Stealth or Survival
+
 You are able to adapt to your surroundings in a way only an invasive species could. You gain the Terrain Stalker general feat and you can spend 1 day of downtime scavenging in your local environment to change Terrain Stalker's terrain choice to a different kind that is common in the area. If you do, you become able to subsist in the local environment without taking the usual –5 penalty after 8 hours of exploration and if you roll a failure, you get a success instead. This change lasts until you spend a week away from the local environment, whereupon it returns to whatever terrain you chose originally.
 
 
