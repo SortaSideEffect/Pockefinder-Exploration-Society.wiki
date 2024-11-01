@@ -19,3 +19,14 @@ You unleash a cloud of pollen or similar spores. All creatures in a 10-foot eman
 - Success The creature receives 1d8 persistent Poison damage for 1d4 rounds.
 - Failure The creature is dazzled and can see only 10 feet away for 1 round.
 - Critical Failure The creature becomes Stunned 1.
+
+***Dry Skin***
+[Free-Action]
+
+Frequency once per minute
+
+Trigger Your turn begins
+
+You gain fast healing equal to half your level until the end of your next turn (You are also healed on the turn where you use this ability). 
+You can spend 1 action every turn to sustain this effect for up to 1 minute, absorbing the ambient moisture to sustain yourself.
+As long as your fast healing persists, If you roll a success or failure on a saving throw against an effect that would deal fire damage or an effect with the Fire trait, you get a critical failure instead.
